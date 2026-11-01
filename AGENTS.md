@@ -1,0 +1,202 @@
+# AGENTS.md
+
+## Purpose
+
+This repository contains the source material for the "Inclusive Customer Lifecycle Mapping and Flow" framework. It is a documentation-first repository rather than a software application: the primary artifact is the Markdown document that defines a customer lifecycle model, inclusive design principles, ethical design rules, and evaluation guidance.
+
+The repository is intended to support research, editorial refinement, and agentic or human-assisted contributions to the lifecycle framework. Any agent working here should treat the content as a living design document that must remain precise, evidence-aware, and aligned with the repository's ethical framing.
+
+## Repository context
+
+- Repository: Double-FW/Inclusive_customer_lifecycle_mapping_and_flow
+- Primary document: `Inclusive_Customer_Lifecycle_Mapping_and_Flow.md`
+- Supporting materials: `README.md`, `LICENSE`
+- Project type: research, policy, and design documentation
+- Core purpose: to describe how organisations can design and evaluate inclusive customer experiences across the lifecycle, from discovery through decision, onboarding, use, support, retention, and exit.
+
+## What the repository is not
+
+This repository is not a conventional application codebase and does not appear to contain a build/test pipeline, application runtime, or package manager configuration. The main value is in the quality, clarity, and integrity of the framework document and its references.
+
+Agents should therefore:
+
+- prefer documentation edits over speculative tooling
+- avoid introducing code or deployment conventions that do not match the repository's scope
+- keep changes focused on the framework's content, structure, and provenance
+
+## Core source of truth
+
+The canonical document is:
+
+- `Inclusive_Customer_Lifecycle_Mapping_and_Flow.md`
+
+This file contains:
+
+- the lifecycle structure and stages (C00–C10)
+- brand outcome framing
+- cognitive design principles
+- capability/capacity/context analysis
+- ethical data management guidance
+- measurement and evaluation frameworks
+- longitudinal review practices
+- sources and provenance
+
+Any agentic task should start from this document unless a change clearly concerns README or repository metadata.
+
+## Working conventions for agents
+
+### 1. Preserve the document's intent
+
+This framework is about inclusive, respectful, and evidence-based service design. Keep the tone aligned with:
+
+- practical design guidance
+- ethical and human-centred framing
+- clear operational language
+- explicit distinction between design principles and legal or diagnostic claims
+
+Avoid introducing language that is cynical, marketing-heavy, or overly legalistic without a clear basis in the document.
+
+### 2. Maintain structure and continuity
+
+The document is highly structured and uses:
+
+- front matter metadata
+- numbered sections
+- lifecycle stage labels such as C00–C10
+- tables for comparisons and evidence
+- Mermaid diagrams for flow logic
+- source and provenance sections
+
+When editing, preserve the current structure, numbering, headings, and terminology unless the change intentionally restructures a section.
+
+### 3. Respect provenance and attribution
+
+The source section is important. Any change that references external frameworks, prior Double FW work, or datasets should preserve the provenance logic and avoid claiming unsupported origin.
+
+Agents should:
+
+- keep source references and attribution intact
+- distinguish between original synthesis and referenced external models
+- avoid presenting this document as a validated measurement instrument unless the text itself is updated to say so
+- preserve the careful framing around legal, accessibility, and ethical boundaries
+
+### 4. Keep ethical boundaries explicit
+
+This repository deals with disability, vulnerability, trauma, ageing, and personal data. Agents must not:
+
+- infer diagnoses or disability status from user data
+- create vulnerability scores or exploitative profiling logic
+- make assumptions about a person's emotional state, substance use, or circumstances without explicit evidence
+- generalise protected characteristics into a simplistic or stigmatising model
+
+The document's ethical framing should remain central in any update.
+
+### 5. Prefer clarity over novelty
+
+This is a design framework document, not a speculative research paper. Agents should prefer:
+
+- clearer wording over clever wording
+- concrete operational examples over vague abstractions
+- stronger links between lifecycle stage and evidence over broad commentary
+
+### 6. Make changes reviewable
+
+When adding or revising content:
+
+- keep edits scoped and purposeful
+- update headings only when necessary
+- maintain internal consistency across lifecycle stages, evidence tables, and source references
+- ensure Mermaid diagrams remain syntactically valid
+- keep Markdown formatting consistent with the existing document
+
+## Recommended workflow for agentic work
+
+### A. Before making a change
+
+1. Read the affected section in `Inclusive_Customer_Lifecycle_Mapping_and_Flow.md`.
+2. Check whether the same concept is discussed elsewhere in the document.
+3. Confirm whether the change affects:
+   - lifecycle stages
+   - measurement definitions
+   - ethical guidance
+   - provenance/source references
+   - repository metadata
+4. Decide whether the requested change is editorial, structural, or conceptual.
+
+### B. During editing
+
+- Keep edits consistent with the repository's voice and design intent.
+- Preserve YAML front matter if the file header is edited.
+- Keep tables aligned and readable.
+- Use plain Markdown and avoid unnecessary HTML.
+- Do not add unsupported claims or invented citations.
+
+### C. After editing
+
+- Re-read the modified section in full to confirm coherence.
+- Check the surrounding sections for terminology drift.
+- Confirm the document still reflects the lifecycle as a set of design and evaluation questions, not a deterministic legal or diagnostic framework.
+- Ensure any added example still fits the repository's ethical and inclusive framing.
+
+## Quality checks to perform before completion
+
+Since this repository is mainly Markdown, the relevant validation is editorial and structural rather than automated build testing. At minimum, check:
+
+- file remains valid Markdown
+- headings and hierarchy are consistent
+- Mermaid blocks are not broken
+- tables remain correctly formatted
+- source references remain accurate and do not claim unsupported authority
+- the document still avoids diagnostic or stigmatising language
+- lifecycle terminology remains consistent (for example C00–C10)
+
+If a build, lint, or markdown validation tool exists in the environment, it may be used, but the repository does not appear to require one for standard content work.
+
+## Appropriate task types
+
+Agents may be asked to:
+
+- improve wording or readability in the lifecycle framework
+- align terminology across sections
+- add or refine examples
+- update repository documentation such as `README.md`
+- propose edits to research or evaluation sections
+- improve section structure or cross-references
+- maintain source and provenance accuracy
+
+Agents should avoid tasks that would require unsupported legal interpretation or unverified claims about actual organisations, users, or regulated practices unless the request clearly supports update to the framework language itself.
+
+## Forbidden or discouraged actions
+
+- Do not fabricate source claims, citations, or references.
+- Do not add a false “official” status or legal validation to the document.
+- Do not turn the framework into a diagnostic or scoring system that labels people.
+- Do not expand the repo into unrelated code, apps, or infrastructure without explicit user direction.
+- Do not remove ethical safeguards or rename the lifecycle stages casually.
+- Do not weaken the distinction between design principle, evidence, and measured outcomes.
+
+## Documentation standards
+
+When creating or updating markdown files:
+
+- use clear headings and concise paragraphs
+- prefer lists and tables for structured information
+- avoid introducing unsupported technical tooling without reason
+- maintain the repository's British English conventions where already present
+- maintain the document's tone of cautious, evidence-based design guidance
+
+## Decision principle
+
+If an agent is uncertain whether a proposed change is consistent with the repository, default to the most conservative interpretation:
+
+- preserve the document's ethical framing
+- preserve the lifecycle model and stage naming
+- preserve source provenance and evidence language
+- keep claims modest, operational, and testable
+- prefer clarity and continuity over novelty
+
+## Summary
+
+This repository is best understood as a carefully structured design and research document. The quality bar for any agentic task is not code correctness alone but editorial and conceptual integrity: preserve the inclusive, ethical, evidence-aware character of the framework while making the content clearer, more actionable, and easier to reuse.
+
+If a future task asks for large structural changes, the agent should validate the impact across the lifecycle stages, ethical safeguards, measurement logic, and source provenance before finalising the update.
