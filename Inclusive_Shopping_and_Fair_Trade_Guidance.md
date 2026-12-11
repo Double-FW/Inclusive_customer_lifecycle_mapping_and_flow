@@ -12,15 +12,19 @@ Build a journey map and service blueprint, then link each meaningful moment to a
 
 WCAG defines **Perceivable, Operable, Understandable and Robust**; Double FW proposes **Satisfactory** as an overarching experience outcome. The [POUR+S brand framework](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX) connects functional delivery to feeling **seen, capable, confident, safe and valued**. These are distinct lenses, not guaranteed emotions, diagnoses or a fifth WCAG principle.
 
-| Lens | Customer expectation | What the team should investigate |
-| --- | --- | --- |
-| Perceivable / seen | I can find and understand what matters, including relevant details and choices, in a form I can use. | Product meaning, price, warnings, images, state and brand meaning survive different ways of receiving information. |
-| Operable / capable | I can explore, select, correct, pay or choose not to proceed using methods that work for me. | Real inputs, accessible alternatives, time, strength, navigation, support and opportunity to recover. |
-| Understandable / confident | I understand the offer, consequences and what happens next. | Clear terms, honest comparisons, orientation, state, relevant explanations and review at the point of decision. |
-| Robust / safe | I can rely on the experience across supported technology, handoffs and changes. | Compatibility, privacy, secure transaction state, actual confirmations, error recovery and support. |
-| Satisfactory / valued | I get a fair opportunity to achieve what matters with dignity and comparable choice, quality, effort and enjoyment. | Ask people what they value and how the experience felt; compare meaningful outcomes, not just conversion or sentiment. |
+Functional questions apply together: can people perceive the information, operate the service, understand the choices and rely on the experience across supported technology and handoffs? Satisfactory asks whether they have a fair opportunity to achieve what matters with dignity and comparable choice, quality and effort.
 
-People may feel several things, or none of these. Ask without imposing labels. A high satisfaction score cannot cancel an access barrier, privacy breach or coerced decision. Functional access, observed outcome and reported emotion require separate evidence.
+The five emotional perspectives below are questions to explore, not a one-to-one mapping to individual functional principles. The same design decision may affect several feelings, and people may describe the experience differently.
+
+| Perspective | Question to explore |
+| --- | --- |
+| Seen | Did the offer recognise my circumstances without making assumptions about me? |
+| Capable | Could I make meaningful choices and act in a way that worked for me? |
+| Confident | Did I understand the product, full cost and what would happen next? |
+| Safe | Could I trust the service with my information, money and decisions? |
+| Valued | Did the organisation respect my time, preferences, privacy and decision to leave? |
+
+Do not assume that people felt a particular emotion or infer it from behaviour. A high satisfaction score cannot cancel an access barrier, privacy breach or coerced decision. Keep functional access, observed outcome and the person's account separate. Use the [shopping outcomes and evidence guide](Shopping_Outcome_and_Experience_Evidence.md) to investigate causes and plan research.
 
 ## The lifecycle-to-pattern bridge
 
@@ -33,7 +37,7 @@ People may feel several things, or none of these. Ask without imposing labels. A
 | C07: solve a problem | Explain real status, preserve context, offer recovery and accessible human support; avoid repeat payment or disclosure. | [Errors](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Section%2022%3A%20Error%20Handling%20Standards.md), [retry](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Section%2023%3A%20Retry%20Standards.md), [complaints](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Section%2032%3A%20Customer%20Communications%20and%20Complaints%20Standards.md). | Is the problem actually resolved, with reasonable delay, effort and retelling? |
 | C08–C10: review, renew, return or leave | Make changes, cancellation, returns, refunds and exit as discoverable and usable as entry; explain real costs and consequences. | [Fair Trade journey routing](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md), [deceptive patterns review](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Section%2029%3A%20Dark%20Patterns%20and%20Inclusive%20Experience%20Review.md). Return-specific patterns may need to be designed and tested locally. | Can the person stop or return without unnecessary pressure, delay, phone-only barriers or repeated information? |
 
-Use the [interaction matrix](Shopping_Interaction_and_Evidence_Matrix.md), [examples](Shopping_Journey_Examples.md) and [agentic shopping guidance](Agentic_Shopping_and_Delegation.md). [Fair Trade's journey routing index](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md) identifies detailed dependencies and local QA cases; read the actual sections and record their revision. A link does not demonstrate implementation.
+Use the [interaction matrix](Shopping_Interaction_and_Evidence_Matrix.md), [examples](Shopping_Journey_Examples.md), [cross-channel shopping guide](Cross_Channel_and_Physical_Shopping.md), [service handoff record](Shopping_Service_Handoff_Record.md), [outcomes and evidence guide](Shopping_Outcome_and_Experience_Evidence.md) and [agentic shopping guidance](Agentic_Shopping_and_Delegation.md). [Fair Trade's journey routing index](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md) identifies detailed dependencies and local QA cases; read the actual sections and record their revision. A link does not demonstrate implementation.
 
 ## How a designer or design system uses this
 

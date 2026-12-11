@@ -10,6 +10,9 @@ This repository brings together a practical framework for designing, reviewing a
 - [Inclusive shopping and Fair Trade guidance](Inclusive_Shopping_and_Fair_Trade_Guidance.md) — turn customer intentions and POUR+S outcomes into journey and component decisions.
 - [Shopping interaction and evidence matrix](Shopping_Interaction_and_Evidence_Matrix.md) — all 11 Annex I perspectives, modes of interaction and evidence.
 - [Shopping journey examples and research](Shopping_Journey_Examples.md) — four fictional journeys and a reusable record.
+- [Shopping outcomes, emotion and evidence](Shopping_Outcome_and_Experience_Evidence.md) — investigate lived experience and relate it to scoped evidence.
+- [Cross-channel and physical shopping](Cross_Channel_and_Physical_Shopping.md) — consider shops, staff, fulfilment and movement between services.
+- [Customer journey service handoff record](Shopping_Service_Handoff_Record.md) — assign ownership, privacy, recovery and resolution across providers.
 - [Agentic shopping and delegation](Agentic_Shopping_and_Delegation.md) — LGIR+S, authority, handoffs, recovery and customer control.
 
 The [Fair Trade UX design system](https://github.com/Double-FW/Fair_Trade_UX_design_system) owns the detailed retail patterns and technical guidance; this repository connects those patterns to the complete customer relationship, including emotional outcomes. The new guides are proposals for review and customer validation, not evidence of a tested shopping service.
