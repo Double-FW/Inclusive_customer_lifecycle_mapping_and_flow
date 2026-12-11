@@ -93,6 +93,12 @@ Translate each campaign promise into delivery evidence. For example, “control 
 
 Do not use a single brand score to cancel a severe access problem. Ask people how the experience felt and examine the behaviour that produced that judgement.
 
+### Applying functional and emotional outcomes to shopping
+
+The five emotional perspectives in this section work alongside **Perceivable, Operable, Understandable and Robust** and Double FW's proposed overarching **Satisfactory** experience outcome. They are questions for customers, not feelings that can be assumed or a fifth WCAG principle. A positive rating cannot erase an accessibility failure or coercion.
+
+Use [Inclusive shopping and Fair Trade guidance](Inclusive_Shopping_and_Fair_Trade_Guidance.md) to connect C00–C10 intentions, brand experience, detailed retail patterns and evidence; use the [interaction matrix](Shopping_Interaction_and_Evidence_Matrix.md) for Annex I functional perspectives, supported modes and checks. Explore [worked shopping journeys](Shopping_Journey_Examples.md) and use [agentic shopping](Agentic_Shopping_and_Delegation.md) when a system interprets goals or acts for someone. These are draft applications for validation; they do not replace the canonical lifecycle or establish legal conformity.
+
 ## 4 Lifecycle mapping
 
 ### C00 Organisational planning and continuous learning

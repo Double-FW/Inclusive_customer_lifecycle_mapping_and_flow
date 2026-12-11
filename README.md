@@ -4,6 +4,16 @@ A customer lifecycle should demonstrate that the organisation continues to deliv
 
 This repository brings together a practical framework for designing, reviewing and improving inclusive customer experiences across the lifecycle. It is intended to help organisations align brand intent, service design, operational delivery, evidence, and ethical decision-making with the real needs and contexts of customers.
 
+## Start here
+
+- [Inclusive customer lifecycle mapping and flow](Inclusive_Customer_Lifecycle_Mapping_and_Flow.md) — the canonical C00–C10 lifecycle framework.
+- [Inclusive shopping and Fair Trade guidance](Inclusive_Shopping_and_Fair_Trade_Guidance.md) — turn customer intentions and POUR+S outcomes into journey and component decisions.
+- [Shopping interaction and evidence matrix](Shopping_Interaction_and_Evidence_Matrix.md) — all 11 Annex I perspectives, modes of interaction and evidence.
+- [Shopping journey examples and research](Shopping_Journey_Examples.md) — four fictional journeys and a reusable record.
+- [Agentic shopping and delegation](Agentic_Shopping_and_Delegation.md) — LGIR+S, authority, handoffs, recovery and customer control.
+
+The [Fair Trade UX design system](https://github.com/Double-FW/Fair_Trade_UX_design_system) owns the detailed retail patterns and technical guidance; this repository connects those patterns to the complete customer relationship, including emotional outcomes. The new guides are proposals for review and customer validation, not evidence of a tested shopping service.
+
 ## Purpose of this information
 
 This document provides a structured way to think about customer experience as a continuous relationship rather than a series of isolated interactions. It supports the design and evaluation of inclusive journeys from initial awareness through decision, onboarding, activation, use, support, renewal and exit.
@@ -53,6 +63,10 @@ The following repositories provide complementary guidance and capabilities for m
 - Managing-Embedded-Accessibility-and-Inclusive-Design: https://github.com/Double-FW/Managing-Embedded-Accessibility-and-Inclusive-Design
 
 ### Design, customer experience and inclusion
+
+- Fair Trade UX design system: https://github.com/Double-FW/Fair_Trade_UX_design_system — retail components, interaction requirements and QA.
+- LGIR+S Agentic Experience Principles: https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles — customer control, transparency, recovery and satisfactory outcomes when an agent acts.
+- Inclusive-Multimodal-UX: https://github.com/Double-FW/Inclusive-Multimodal-UX — preserve meaning, state and choice across modes.
 
 - Inclusive_and_Effective_Design: https://github.com/Double-FW/Inclusive_and_Effective_Design
 - Inclusive-Product-Design-Principles: https://github.com/Double-FW/Inclusive-Product-Design-Principles
