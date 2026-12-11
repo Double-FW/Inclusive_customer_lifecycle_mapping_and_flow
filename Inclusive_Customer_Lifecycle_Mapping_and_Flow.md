@@ -189,6 +189,21 @@ Map cancellation, switching, refunds, data preferences, account closure, bereave
 
 Preserve essential continuity during a transition and explain what cannot be reversed. Offer feedback without making it compulsory. Re-entry should be customer initiated or based on a valid communication preference, not automatic win-back campaigns following sensitive events.
 
+### Customer email throughout the lifecycle
+
+When email is used, apply [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) to the whole message and the linked customer journey. The lifecycle owner should plan and verify:
+
+| Stage | Examples of email to consider |
+| --- | --- |
+| C01–C02 awareness and evaluation | Offers, newsletters, product information and qualifications. |
+| C03 decision and commitment | Purchase or booking confirmation, payment status and receipts. |
+| C04 onboarding and account access | Sign-in confirmation, verification, one-time codes, password reset and account recovery. |
+| C05–C06 receipt and use | Delivery or collection, activation, updates and important service information. |
+| C07 support and recovery | Complaints, case updates, returns, refunds and support handoffs. |
+| C08–C10 renewal, advocacy and exit | Renewal and changed terms, voluntary feedback, cancellation and closure confirmation. |
+
+Make the purpose, essential information, relevant deadlines, costs and next action usable in the delivered HTML and any supplied plain-text version. Respect chosen communication preferences and privacy; do not use personal or disability information unnecessarily. Test actual messages in supported clients and assistive technology and test their destinations, expiry and recovery separately. A draft, sent message, delivered message and resolved customer outcome are distinct evidence. Where email is unusable, offer an appropriate supported alternative rather than assuming it is available.
+
 ### Shared lifecycle evidence map
 
 | Stage | Typical accountable role | Evidence beyond business activity |
