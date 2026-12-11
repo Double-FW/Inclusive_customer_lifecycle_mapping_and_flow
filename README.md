@@ -17,6 +17,8 @@ This repository brings together a practical framework for designing, reviewing a
 
 The [Fair Trade UX design system](https://github.com/Double-FW/Fair_Trade_UX_design_system) owns the detailed retail patterns and technical guidance; this repository connects those patterns to the complete customer relationship, including emotional outcomes. The new guides are proposals for review and customer validation, not evidence of a tested shopping service.
 
+For account access, offers, purchase and follow-up email, use the [lifecycle email map](Inclusive_Customer_Lifecycle_Mapping_and_Flow.md#customer-email-throughout-the-lifecycle) with [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md). Test the delivered message and linked journey in their actual contexts.
+
 ## Purpose of this information
 
 This document provides a structured way to think about customer experience as a continuous relationship rather than a series of isolated interactions. It supports the design and evaluation of inclusive journeys from initial awareness through decision, onboarding, activation, use, support, renewal and exit.

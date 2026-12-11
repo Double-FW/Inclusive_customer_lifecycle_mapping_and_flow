@@ -18,6 +18,10 @@ Use [Fair Trade's journey routing index](https://github.com/Double-FW/Fair_Trade
 
 Where a shopping agent is involved, apply all five [LGIR+S](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles) lenses, verify authority at action boundaries, preserve a non-agent route and distinguish proposed, submitted, confirmed and unknown state. Never infer permission to purchase, disclose data, collect personal data, contact participants or publish external material from this guidance. Verify prices and payment states through actual services; avoid duplicate transactions. Present real customer experience as evidence only when researched with relevant people.
 
+## Customer email routing
+
+For customer emails across C01–C10—including offers, sign-in confirmation, codes, password reset, purchases, delivery, support, refunds and closure—use the [lifecycle email map](Inclusive_Customer_Lifecycle_Mapping_and_Flow.md#customer-email-throughout-the-lifecycle) and [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md). Test the final delivered message in supported clients and assistive technology and test any linked journey and recovery. Keep messages, delivery and customer outcomes distinct; never publish credentials, codes or recipient data. Drafting or review does not authorise dispatch.
+
 ## Repository context
 
 - Repository: Double-FW/Inclusive_customer_lifecycle_mapping_and_flow
