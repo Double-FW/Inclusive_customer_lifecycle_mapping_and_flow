@@ -6,11 +6,21 @@ This repository contains the source material for the "Inclusive Customer Lifecyc
 
 The repository is intended to support research, editorial refinement, and agentic or human-assisted contributions to the lifecycle framework. Any agent working here should treat the content as a living design document that must remain precise, evidence-aware, and aligned with the repository's ethical framing.
 
+## Shopping and agentic journey routing
+
+Start with the canonical lifecycle framework, then read [Inclusive shopping and Fair Trade guidance](Inclusive_Shopping_and_Fair_Trade_Guidance.md), the [interaction and evidence matrix](Shopping_Interaction_and_Evidence_Matrix.md), [worked examples](Shopping_Journey_Examples.md) and, when an agent acts, [agentic shopping and delegation](Agentic_Shopping_and_Delegation.md).
+
+For each task, identify the customer goal, lifecycle stages, affected people, actual host and version, supported inputs and outputs, failure states and evidence. Consider all eleven Annex I Section VII perspectives and their combinations without inferring disability or requiring diagnosis. Distinguish functional access, customer outcomes and the customer's own emotional account. Record evidence and unknowns separately. Examples are fictional and are not observed findings.
+
+Use [Fair Trade's journey routing index](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md) and relevant numbered sections for retail implementation, not as proof of compliance or as native app code. Specify and verify keyboard, pointer, touch and voice input and visual and audio output as applicable, including chosen assistive technologies, privacy, recovery and handoffs. Do not equate screen-reader users with blindness or audio with every nonvisual route. Apply WCAG, EN and law only with the correct scope, edition and actual authority.
+
+Where a shopping agent is involved, apply all five [LGIR+S](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles) lenses, verify authority at action boundaries, preserve a non-agent route and distinguish proposed, submitted, confirmed and unknown state. Never infer permission to purchase, disclose data, collect personal data, contact participants or publish external material from this guidance. Verify prices and payment states through actual services; avoid duplicate transactions. Present real customer experience as evidence only when researched with relevant people.
+
 ## Repository context
 
 - Repository: Double-FW/Inclusive_customer_lifecycle_mapping_and_flow
 - Primary document: `Inclusive_Customer_Lifecycle_Mapping_and_Flow.md`
-- Supporting materials: `README.md`, `LICENSE`
+- Supporting materials: `README.md`, `LICENSE`, and the shopping, interaction, worked-example and agentic-shopping guides linked above.
 - Project type: research, policy, and design documentation
 - Core purpose: to describe how organisations can design and evaluate inclusive customer experiences across the lifecycle, from discovery through decision, onboarding, use, support, retention, and exit.
 
