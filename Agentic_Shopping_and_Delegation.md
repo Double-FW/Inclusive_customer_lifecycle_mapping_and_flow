@@ -44,6 +44,27 @@ A customer asks an agent to find food for a shared meal within a total budget, e
 
 **Evidence to collect:** task and mode used, correct alternatives and totals, approval and enforcement events, time to act, successful status reconciliation, unwanted purchase or data disclosure, effort and the customer's account of control and satisfaction. Test with affected customers and supported technology; no result is claimed here.
 
+## Who does the agent serve?
+
+An agent may be operated for a customer, a retailer, marketplace or another intermediary. Record the operator, commercial interests, who pays, what the agent can access and what it cannot compare. A conversational tone or statement that an agent is “helping” does not establish that it is independent or acts solely in the customer's interests.
+
+- Identify sponsored results, paid placements, affiliate arrangements and material ranking influences at the decision point in accessible modes. Explain important omissions, restricted suppliers, unavailable products and uncertain or stale information.
+- Let customers specify and change relevant factors, see meaningful alternatives, question an ordering and inspect supporting sources where available. Do not assume the lowest price or the retailer's conversion objective expresses the customer's priorities.
+- Where interests conflict, do not silently favour the operator. Record the conflict, decision owner and remedy. Assess pressure, misleading defaults and omissions using [Deceptive Patterns and Inclusive Experience Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation).
+- Give the customer an accessible route to challenge an action, obtain correction or support and learn who is responsible. Identify the retailer, agent operator, marketplace, payment provider and delivery service's actual roles and escalation paths; where responsibilities are disputed, maintain a named customer-facing owner. Use the [service handoff record](Shopping_Service_Handoff_Record.md).
+
+## Repeat purchases: continuing authority and changing circumstances
+
+**Illustrative scenario, not an observed result:** A person authorises an agent to reorder a household product each month within an agreed total budget and chooses an accessible written summary. The product changes, delivery costs rise and a preferred substitute becomes unavailable.
+
+Agree the actual scope, merchant, products, quantity, period, total and cumulative spending limits, substitution and disclosure rules, frequency, expiry, notification, and how to pause, change or revoke. Make those controls accessible through the customer's chosen supported input and output. A recurring instruction does not authorise unlimited price increases, new subscriptions or unrelated purchases.
+
+Before acting, check current product, price, fees, stock, delivery and authority. Where a material change falls outside the agreed boundary, pause that action and present the change and viable alternatives; do not treat silence as new consent. Within an existing valid and bounded authorisation, avoid introducing unnecessary confirmation steps. After an authorised purchase, report actual status and cumulative spend with a route to inspect and correct the record.
+
+On pause or revocation, prevent future actions where technically possible, identify any action already submitted and explain what can be stopped, cancelled or compensated. If an order or payment is uncertain, reconcile provider events before retrying; do not issue a second purchase based on a generated assurance. Provide a non-agent route and accessible human support where needed. Record unknowns and responsibility across each handoff.
+
+**Evaluation questions:** Can people set, inspect and withdraw the actual authority? Are limits enforced at the action boundary? Do notices and alternatives work across supported interaction modes without extra privacy or cost? Can a customer identify sponsored recommendations and omissions? Did the customer gain autonomy without carrying excessive monitoring and correction work? Test with affected people and real event evidence; record outcomes separately from the agent's explanation.
+
 ## Implementation and research handoff
 
 Use the [interaction and evidence matrix](Shopping_Interaction_and_Evidence_Matrix.md) for keyboard, pointer, touch, voice, visual and audio paths. Route specific web interactions to [Fair Trade's agent journey index](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md), [checkout](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Section%2018%3A%20Checkout%20Flow%20Standards.md), [payment](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Section%2019%3A%20Payment%20Standards.md) and [error handling](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Section%2022%3A%20Error%20Handling%20Standards.md). The applicable Fair Trade component helps deliver an interaction; it does not itself provide agent governance or prove equivalent outcomes.
