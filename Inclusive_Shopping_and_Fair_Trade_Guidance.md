@@ -39,6 +39,12 @@ Do not assume that people felt a particular emotion or infer it from behaviour. 
 
 Use the [interaction matrix](Shopping_Interaction_and_Evidence_Matrix.md), [examples](Shopping_Journey_Examples.md), [cross-channel shopping guide](Cross_Channel_and_Physical_Shopping.md), [service handoff record](Shopping_Service_Handoff_Record.md), [outcomes and evidence guide](Shopping_Outcome_and_Experience_Evidence.md) and [agentic shopping guidance](Agentic_Shopping_and_Delegation.md). [Fair Trade's journey routing index](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/main/Agent_Journey_Routing_Index.md) identifies detailed dependencies and local QA cases; read the actual sections and record their revision. A link does not demonstrate implementation.
 
+## Account, purchase and follow-up email
+
+Use [Double FW's email accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md) for login confirmation, verification and one-time codes, password reset, offers, product information, purchase confirmation, delivery, support, returns, refunds and cancellation. Follow the relevant [lifecycle stage map](Inclusive_Customer_Lifecycle_Mapping_and_Flow.md#customer-email-throughout-the-lifecycle).
+
+Preserve meaningful content, qualifications and actions in the actual delivered message, including its HTML and any supplied plain-text version. Test supported clients, assistive technology and the linked service journey, including expired or delayed verification and support. Keep communication preferences and privacy under the customer's control where supported. An email being prepared, sent or received does not establish that the customer completed the task.
+
 ## How a designer or design system uses this
 
 1. Name the customer goal, affected people, lifecycle stage, channel, service owner, product/version, intended emotional qualities and expected outcome.
