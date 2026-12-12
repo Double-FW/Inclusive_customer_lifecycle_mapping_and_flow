@@ -1,0 +1,17 @@
+{
+  "source_repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+  "destination_dataset": "GarethFW/Inclusive_customer_lifecycle_mapping_and_flow",
+  "dataset_version": "1.0.0",
+  "document_files": [
+    "AGENTS.md",
+    "Agentic_Shopping_and_Delegation.md",
+    "Cross_Channel_and_Physical_Shopping.md",
+    "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+    "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+    "README.md",
+    "Shopping_Interaction_and_Evidence_Matrix.md",
+    "Shopping_Journey_Examples.md",
+    "Shopping_Outcome_and_Experience_Evidence.md",
+    "Shopping_Service_Handoff_Record.md"
+  ]
+}
