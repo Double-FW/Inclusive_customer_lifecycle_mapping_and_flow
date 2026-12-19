@@ -71,10 +71,10 @@ The following repositories provide complementary guidance and capabilities for m
 
 - Fair Trade UX design system: https://github.com/Double-FW/Fair_Trade_UX_design_system — retail components, interaction requirements and QA.
 - LGIR+S Agentic Experience Principles: https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles — customer control, transparency, recovery and satisfactory outcomes when an agent acts.
-- Inclusive-Multimodal-UX: https://github.com/Double-FW/Inclusive-Multimodal-UX — preserve meaning, state and choice across modes.
+- [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) — preserve meaning, state and choice across modes.
 
-- Inclusive_and_Effective_Design: https://github.com/Double-FW/Inclusive_and_Effective_Design
-- Inclusive-Product-Design-Principles: https://github.com/Double-FW/Inclusive-Product-Design-Principles
+- [Design Thinking: service outcomes (IDSO) (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md)
+- [Design Thinking: good design principles (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/good-design/rams-multimodal-principles.md)
 - Cognitive-UX-Design: https://github.com/Double-FW/Cognitive-UX-Design
 - POUR-for-Branding-Systems-and-CX: https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX
 
@@ -88,7 +88,7 @@ The following repositories provide complementary guidance and capabilities for m
 ### Related lived and organisational context
 
 - Disabled-Employee-Lifecycle: https://github.com/Double-FW/Disabled-Employee-Lifecycle
-- Accessibility-and-Inclusive-Design-Knowledge-Base: https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base
+- [Design Thinking: barriers and comparable experience (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/human-reality/barriers-opportunities-and-comparable-experience.md)
 
 ## Recommended use alongside these resources
 
