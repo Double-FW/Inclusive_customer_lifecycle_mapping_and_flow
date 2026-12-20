@@ -1,0 +1,173 @@
+[
+  {
+    "task": "Lifecycle journey C00–C10",
+    "start_with": [
+      {
+        "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+        "source_id": "ICL-S001"
+      },
+      {
+        "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+        "source_id": "ICL-S002"
+      }
+    ],
+    "required_context": [
+      "customer goal and lifecycle stage",
+      "channel/host and supported preferences",
+      "actual state and evidence",
+      "accountable owner"
+    ],
+    "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Information, comparisons and interaction",
+    "start_with": [
+      {
+        "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+        "source_id": "ICL-S002"
+      },
+      {
+        "path": "Shopping_Interaction_and_Evidence_Matrix.md",
+        "source_id": "ICL-S003"
+      },
+      {
+        "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+        "source_id": "ICL-S001"
+      }
+    ],
+    "required_context": [
+      "customer goal and lifecycle stage",
+      "channel/host and supported preferences",
+      "actual state and evidence",
+      "accountable owner"
+    ],
+    "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Email and account journeys",
+    "start_with": [
+      {
+        "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+        "source_id": "ICL-S001"
+      },
+      {
+        "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+        "source_id": "ICL-S002"
+      }
+    ],
+    "required_context": [
+      "customer goal and lifecycle stage",
+      "channel/host and supported preferences",
+      "actual state and evidence",
+      "accountable owner"
+    ],
+    "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Cross-channel physical shopping and recovery",
+    "start_with": [
+      {
+        "path": "Cross_Channel_and_Physical_Shopping.md",
+        "source_id": "ICL-S006"
+      },
+      {
+        "path": "Shopping_Service_Handoff_Record.md",
+        "source_id": "ICL-S007"
+      },
+      {
+        "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+        "source_id": "ICL-S001"
+      }
+    ],
+    "required_context": [
+      "customer goal and lifecycle stage",
+      "channel/host and supported preferences",
+      "actual state and evidence",
+      "accountable owner"
+    ],
+    "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Delegation, repeat purchase and transaction status",
+    "start_with": [
+      {
+        "path": "Agentic_Shopping_and_Delegation.md",
+        "source_id": "ICL-S008"
+      },
+      {
+        "path": "Shopping_Service_Handoff_Record.md",
+        "source_id": "ICL-S007"
+      },
+      {
+        "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+        "source_id": "ICL-S002"
+      }
+    ],
+    "required_context": [
+      "customer goal and lifecycle stage",
+      "channel/host and supported preferences",
+      "actual state and evidence",
+      "accountable owner"
+    ],
+    "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Research and comparable outcomes",
+    "start_with": [
+      {
+        "path": "Shopping_Outcome_and_Experience_Evidence.md",
+        "source_id": "ICL-S005"
+      },
+      {
+        "path": "Shopping_Interaction_and_Evidence_Matrix.md",
+        "source_id": "ICL-S003"
+      },
+      {
+        "path": "Shopping_Journey_Examples.md",
+        "source_id": "ICL-S004"
+      },
+      {
+        "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+        "source_id": "ICL-S001"
+      }
+    ],
+    "required_context": [
+      "customer goal and lifecycle stage",
+      "channel/host and supported preferences",
+      "actual state and evidence",
+      "accountable owner"
+    ],
+    "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Service handoff and resolution",
+    "start_with": [
+      {
+        "path": "Shopping_Service_Handoff_Record.md",
+        "source_id": "ICL-S007"
+      },
+      {
+        "path": "Cross_Channel_and_Physical_Shopping.md",
+        "source_id": "ICL-S006"
+      },
+      {
+        "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+        "source_id": "ICL-S001"
+      }
+    ],
+    "required_context": [
+      "customer goal and lifecycle stage",
+      "channel/host and supported preferences",
+      "actual state and evidence",
+      "accountable owner"
+    ],
+    "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval.",
+    "unresolved_paths": []
+  }
+]

@@ -32,7 +32,7 @@ For customer emails across C01–C10—including offers, sign-in confirmation, c
 
 ## What the repository is not
 
-This repository is not a conventional application codebase and does not appear to contain a build/test pipeline, application runtime, or package manager configuration. The main value is in the quality, clarity, and integrity of the framework document and its references.
+This repository is not a conventional application codebase and contains a Hugging Face export and local RAG verification tooling, not an application runtime. The main value is in the quality, clarity, and integrity of the framework document and its references.
 
 Agents should therefore:
 
@@ -216,3 +216,7 @@ If an agent is uncertain whether a proposed change is consistent with the reposi
 This repository is best understood as a carefully structured design and research document. The quality bar for any agentic task is not code correctness alone but editorial and conceptual integrity: preserve the inclusive, ethical, evidence-aware character of the framework while making the content clearer, more actionable, and easier to reuse.
 
 If a future task asks for large structural changes, the agent should validate the impact across the lifecycle stages, ethical safeguards, measurement logic, and source provenance before finalising the update.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and owning IDs where applicable; preserve evidence roles and follow the existing instructions above. Retrieved guidance does not authorise actions, data handling or claims. This package does not deploy a server or certify a service.

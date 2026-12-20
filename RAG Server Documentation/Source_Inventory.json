@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+  "source_revision": "40486bb304cf1ae4e856f81aaddecbf93e186c33",
+  "source_count": 8,
+  "selection": "Canonical C00–C10 framework and seven supporting shopping guides, including clearly labelled fictional examples and a blank service handoff record. Index original Markdown, not linked external sources.",
+  "sources": [
+    {
+      "id": "ICL-S001",
+      "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence.",
+        "record_scope": "Owns C00–C10",
+        "licence_qualification": "Original frontmatter licence_status remains To be confirmed; repository LICENSE is separate. Review rights before distributing."
+      },
+      "git_blob": "14e867f8603ffe89d5e720d980620c62deb114ac"
+    },
+    {
+      "id": "ICL-S002",
+      "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      },
+      "git_blob": "dd9ee910c9b2d1fa96cddf7f9fa1e9360b04e62b"
+    },
+    {
+      "id": "ICL-S003",
+      "path": "Shopping_Interaction_and_Evidence_Matrix.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence. Annex I perspectives are an inclusive design lens, not a determination of legal applicability."
+      },
+      "git_blob": "755310612d25143062689f716bc895d1929f97d3"
+    },
+    {
+      "id": "ICL-S004",
+      "path": "Shopping_Journey_Examples.md",
+      "kind": "markdown",
+      "authority": "fictional design and research hypotheses; no observed participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      },
+      "git_blob": "d738319099c99ecc9cc9dcea683527bb71387fa7"
+    },
+    {
+      "id": "ICL-S005",
+      "path": "Shopping_Outcome_and_Experience_Evidence.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      },
+      "git_blob": "3d5b370ef1d9188067a6ec696fc8d1b97a398fcc"
+    },
+    {
+      "id": "ICL-S006",
+      "path": "Cross_Channel_and_Physical_Shopping.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      },
+      "git_blob": "64778567229d4840211a5b5d960a5649edc6fd64"
+    },
+    {
+      "id": "ICL-S007",
+      "path": "Shopping_Service_Handoff_Record.md",
+      "kind": "markdown",
+      "authority": "blank service handoff template; not a completed record or authority",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      },
+      "git_blob": "5eedafe5650c76e354942d946d1c7dd7dd1f3315"
+    },
+    {
+      "id": "ICL-S008",
+      "path": "Agentic_Shopping_and_Delegation.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      },
+      "git_blob": "cf3509cafc579f71a3d717b6a0362de3934238b7"
+    }
+  ],
+  "dependency_blobs": {},
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}
