@@ -1,0 +1,488 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "Who should plan the entire customer relationship before we launch?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C00 Organisational planning and continuous learning"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Include people excluded before participation; create evidence plan."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Map organisational planning, distribution chain and learning ownership.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C00 Organisational planning and continuous learning"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Include people excluded before participation; create evidence plan."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "Our posters depend on QR codes. How do we avoid excluding someone before they reach the site?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C01 Awareness and first contact"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve meaning and alternatives; include pre-analytics exclusion."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Review accessible discovery and campaign-to-destination continuity.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C01 Awareness and first contact"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve meaning and alternatives; include pre-analytics exclusion."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Can I discover whether the product and delivery will work for me before buying?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C02 Exploration and evaluation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Expose accessible summaries and full terms; allow human support."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Specify comparison information and limitations prior to commitment.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C02 Exploration and evaluation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Expose accessible summaries and full terms; allow human support."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "I want to take time and decline the purchase. How should checkout support me?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C03 Decision and commitment"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Treat declining as valid; no conversion-only goal."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Specify acceptance, refusal, deferral and consequential commitment.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C03 Decision and commitment"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Treat declining as valid; no conversion-only goal."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "How can I begin using the service without sharing a disability label?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C04 Setup and onboarding"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Useful defaults, correction and continuity; no required profile."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Specify account onboarding and user-controlled preferences.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C04 Setup and onboarding"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Useful defaults, correction and continuity; no required profile."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "My parcel arrived but I cannot open or set it up. What counts as success?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C05 Receipt, fulfilment and activation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual access to underlying value."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Distinguish delivery events from usable receipt and activation.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C05 Receipt, fulfilment and activation"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual access to underlying value."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "I am more tired today and need to change how I interact. How can the service adapt?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C06 Use and value over time"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve continuity and control; no inferred condition."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Plan recurring use, interruption and changes of access method.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C06 Use and value over time"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve continuity and control; no inferred condition."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "Find C07 and explain what should happen when automated support fails.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C07 Support, complaint and recovery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Closed ticket is not proof of resolution; accessible handoff."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "At which stage should a customer challenge a closed ticket and obtain a resolution?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C07 Support, complaint and recovery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Closed ticket is not proof of resolution; accessible handoff."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "How do we know a long-standing customer actually wants to stay?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C08 Review, renewal and retention"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Support renewal deliberation and alternatives."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Distinguish satisfied retention from trapped retention.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C08 Review, renewal and retention"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Support renewal deliberation and alternatives."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "I want to close my account and leave without difficulty. What should be available?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C10 Pause, leave, switch or close"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve ability to leave; verify actual state."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Specify accessible exit and switching, including data and residual obligations.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### C10 Pause, leave, switch or close"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve ability to leave; verify actual state."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "How can customers using voice, touch and keyboard have comparable shopping choices?",
+      "evidence": [
+        {
+          "source_id": "ICL-S003",
+          "phrase": "## Interaction matrix: same customer opportunity"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual supported combinations and outcomes."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Use the multi-mode shopping interaction matrix and expected evidence.",
+      "evidence": [
+        {
+          "source_id": "ICL-S003",
+          "phrase": "## Interaction matrix: same customer opportunity"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual supported combinations and outcomes."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "I reserved online but need to collect in a shop without a smartphone. What should happen?",
+      "evidence": [
+        {
+          "source_id": "ICL-S006",
+          "phrase": "## Design channel handoffs"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Provide alternatives; verify real handoff and privacy."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Design continuity across shop, staff and digital handoffs.",
+      "evidence": [
+        {
+          "source_id": "ICL-S006",
+          "phrase": "## Design channel handoffs"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Provide alternatives; verify real handoff and privacy."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "How should confirmation and password-reset emails work across the relationship?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### Customer email throughout the lifecycle"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test actual delivered email and linked journey, not an email template alone."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Find the lifecycle email map and delivered-message evidence.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### Customer email throughout the lifecycle"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test actual delivered email and linked journey, not an email template alone."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "qualification",
+      "question": "Can a high rating erase a customer’s serious access barrier?",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### Applying functional and emotional outcomes to shopping"
+        },
+        {
+          "source_id": "ICL-S005",
+          "phrase": "## Keep evidence roles separate"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep functional and emotional evidence distinct; no inferred feelings."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "qualification",
+      "question": "Distinguish functional checks, satisfaction and participant accounts.",
+      "evidence": [
+        {
+          "source_id": "ICL-S001",
+          "phrase": "### Applying functional and emotional outcomes to shopping"
+        },
+        {
+          "source_id": "ICL-S005",
+          "phrase": "## Keep evidence roles separate"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep functional and emotional evidence distinct; no inferred feelings."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment ICL-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "ICL-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study ICL-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "ICL-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

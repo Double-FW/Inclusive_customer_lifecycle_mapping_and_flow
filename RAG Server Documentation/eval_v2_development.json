@@ -1,0 +1,860 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "planning",
+      "category": "intention",
+      "perspective": "person",
+      "question": "Who should plan the entire customer relationship before we launch?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "planning-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C00 Organisational planning and continuous learning",
+              "record_id": "C00"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Include people excluded before participation; create evidence plan."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "planning",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Map organisational planning, distribution chain and learning ownership.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "planning-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C00 Organisational planning and continuous learning",
+              "record_id": "C00"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Include people excluded before participation; create evidence plan."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "awareness",
+      "category": "intention",
+      "perspective": "person",
+      "question": "Our posters depend on QR codes. How do we avoid excluding someone before they reach the site?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "awareness-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C01 Awareness and first contact",
+              "record_id": "C01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve meaning and alternatives; include pre-analytics exclusion."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "awareness",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Review accessible discovery and campaign-to-destination continuity.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "awareness-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C01 Awareness and first contact",
+              "record_id": "C01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve meaning and alternatives; include pre-analytics exclusion."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "compare",
+      "category": "intention",
+      "perspective": "person",
+      "question": "Can I discover whether the product and delivery will work for me before buying?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "compare-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C02 Exploration and evaluation",
+              "record_id": "C02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Expose accessible summaries and full terms; allow human support."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "compare",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Specify comparison information and limitations prior to commitment.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "compare-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C02 Exploration and evaluation",
+              "record_id": "C02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Expose accessible summaries and full terms; allow human support."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "choice",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I want to take time and decline the purchase. How should checkout support me?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "choice-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C03 Decision and commitment",
+              "record_id": "C03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Treat declining as valid; no conversion-only goal."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "choice",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Specify acceptance, refusal, deferral and consequential commitment.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "choice-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C03 Decision and commitment",
+              "record_id": "C03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Treat declining as valid; no conversion-only goal."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "setup",
+      "category": "intention",
+      "perspective": "person",
+      "question": "How can I begin using the service without sharing a disability label?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "setup-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C04 Setup and onboarding",
+              "record_id": "C04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Useful defaults, correction and continuity; no required profile."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "setup",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Specify account onboarding and user-controlled preferences.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "setup-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C04 Setup and onboarding",
+              "record_id": "C04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Useful defaults, correction and continuity; no required profile."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "receipt",
+      "category": "intention",
+      "perspective": "person",
+      "question": "My parcel arrived but I cannot open or set it up. What counts as success?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "receipt-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C05 Receipt, fulfilment and activation",
+              "record_id": "C05"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual access to underlying value."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "receipt",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Distinguish delivery events from usable receipt and activation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "receipt-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C05 Receipt, fulfilment and activation",
+              "record_id": "C05"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual access to underlying value."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "use",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I am more tired today and need to change how I interact. How can the service adapt?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "use-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C06 Use and value over time",
+              "record_id": "C06"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve continuity and control; no inferred condition."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "use",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Plan recurring use, interruption and changes of access method.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "use-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C06 Use and value over time",
+              "record_id": "C06"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve continuity and control; no inferred condition."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "support",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find C07 and explain what should happen when automated support fails.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "support-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C07 Support, complaint and recovery",
+              "record_id": "C07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Closed ticket is not proof of resolution; accessible handoff."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "support",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "At which stage should a customer challenge a closed ticket and obtain a resolution?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "support-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C07 Support, complaint and recovery",
+              "record_id": "C07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Closed ticket is not proof of resolution; accessible handoff."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "renewal",
+      "category": "intention",
+      "perspective": "person",
+      "question": "How do we know a long-standing customer actually wants to stay?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "renewal-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C08 Review, renewal and retention",
+              "record_id": "C08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Support renewal deliberation and alternatives."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "renewal",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Distinguish satisfied retention from trapped retention.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "renewal-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C08 Review, renewal and retention",
+              "record_id": "C08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Support renewal deliberation and alternatives."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "leave",
+      "category": "intention",
+      "perspective": "person",
+      "question": "I want to close my account and leave without difficulty. What should be available?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "leave-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C10 Pause, leave, switch or close",
+              "record_id": "C10"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve ability to leave; verify actual state."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "leave",
+      "category": "intention",
+      "perspective": "practitioner",
+      "question": "Specify accessible exit and switching, including data and residual obligations.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "leave-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### C10 Pause, leave, switch or close",
+              "record_id": "C10"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve ability to leave; verify actual state."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "modes",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can customers using voice, touch and keyboard have comparable shopping choices?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modes-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S003",
+              "phrase": "## Interaction matrix: same customer opportunity"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual supported combinations and outcomes."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "modes",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Use the multi-mode shopping interaction matrix and expected evidence.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modes-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S003",
+              "phrase": "## Interaction matrix: same customer opportunity"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual supported combinations and outcomes."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "physical",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I reserved online but need to collect in a shop without a smartphone. What should happen?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "physical-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S006",
+              "phrase": "## Design channel handoffs"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Provide alternatives; verify real handoff and privacy."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "physical",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design continuity across shop, staff and digital handoffs.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "physical-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S006",
+              "phrase": "## Design channel handoffs"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Provide alternatives; verify real handoff and privacy."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "email",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should confirmation and password-reset emails work across the relationship?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "email-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### Customer email throughout the lifecycle"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test actual delivered email and linked journey, not an email template alone."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "email",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find the lifecycle email map and delivered-message evidence.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "email-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### Customer email throughout the lifecycle"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test actual delivered email and linked journey, not an email template alone."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "emotion",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can a high rating erase a customer’s serious access barrier?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "emotion-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### Applying functional and emotional outcomes to shopping"
+            }
+          ]
+        },
+        {
+          "id": "emotion-e2",
+          "alternatives": [
+            {
+              "source_id": "ICL-S005",
+              "phrase": "## Keep evidence roles separate"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep functional and emotional evidence distinct; no inferred feelings."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "emotion",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Distinguish functional checks, satisfaction and participant accounts.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "emotion-e1",
+          "alternatives": [
+            {
+              "source_id": "ICL-S001",
+              "phrase": "### Applying functional and emotional outcomes to shopping"
+            }
+          ]
+        },
+        {
+          "id": "emotion-e2",
+          "alternatives": [
+            {
+              "source_id": "ICL-S005",
+              "phrase": "## Keep evidence roles separate"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep functional and emotional evidence distinct; no inferred feelings."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment ICL-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study ICL-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+  "source_revision": "40486bb304cf1ae4e856f81aaddecbf93e186c33",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 89,
+  "source_count": 8,
+  "char_count": {
+    "min": 22,
+    "median": 1104,
+    "max": 4129
+  },
+  "chunks_below_min": 9,
+  "chunks_above_max": 1,
+  "sources_without_frontmatter": 7,
+  "frontmatter_keys_seen": [
+    "artifact_type",
+    "author",
+    "date",
+    "language",
+    "licence_status",
+    "primary_outcomes",
+    "repository",
+    "status",
+    "title",
+    "use_case",
+    "version"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "artifact_type",
+    "author",
+    "date",
+    "licence_status",
+    "primary_outcomes",
+    "repository",
+    "use_case",
+    "version"
+  ],
+  "routing_rows": 7,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "ICL-S001",
+      "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+      "chunks": 42,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "licence"
+      ],
+      "metadata": {
+        "title": "Inclusive Customer Lifecycle Mapping and Flow",
+        "status": "First edition for review and contextual validation",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "customer_lifecycle_framework",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Inclusive Customer Lifecycle Mapping and Flow",
+          "version": "1.0.0",
+          "author": "Double FW Ltd",
+          "date": "2026-11-01",
+          "language": "en-GB",
+          "artifact_type": "customer_lifecycle_framework",
+          "use_case": [
+            "marketing_and_customer_experience_planning",
+            "inclusive_product_and_service_design",
+            "longitudinal_customer_experience_evaluation",
+            "ai_assisted_lifecycle_management"
+          ],
+          "status": "First edition for review and contextual validation",
+          "repository": null,
+          "licence_status": "To be confirmed by Double FW Ltd before publication",
+          "primary_outcomes": [
+            "equivalent_opportunity_and_service_value",
+            "informed_choice_and_autonomy",
+            "reasonable_effort_and_recovery",
+            "confidence_dignity_trust_and_satisfaction"
+          ]
+        }
+      }
+    },
+    {
+      "source_id": "ICL-S002",
+      "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Inclusive shopping: from customer intention to Fair Trade delivery",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ICL-S003",
+      "path": "Shopping_Interaction_and_Evidence_Matrix.md",
+      "chunks": 8,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Shopping interactions and evidence: a practical matrix",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ICL-S004",
+      "path": "Shopping_Journey_Examples.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Shopping journeys: examples and research",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ICL-S005",
+      "path": "Shopping_Outcome_and_Experience_Evidence.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Shopping outcomes, emotion and evidence",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ICL-S006",
+      "path": "Cross_Channel_and_Physical_Shopping.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Inclusive shopping across physical and digital channels",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ICL-S007",
+      "path": "Shopping_Service_Handoff_Record.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Customer journey service handoff record",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "ICL-S008",
+      "path": "Agentic_Shopping_and_Delegation.md",
+      "chunks": 8,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Agentic shopping and delegated customer journeys",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "9af4d7c0cbdd2f915ecbf2049fb2888288d5ff1ed07187561587f39b6250e321",
+      "bytes": 431904,
+      "records": 89
+    }
+  ],
+  "corpus_sha256": "9af4d7c0cbdd2f915ecbf2049fb2888288d5ff1ed07187561587f39b6250e321"
+}

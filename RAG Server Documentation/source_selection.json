@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+  "sources": [
+    {
+      "id": "ICL-S001",
+      "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence.",
+        "record_scope": "Owns C00–C10",
+        "licence_qualification": "Original frontmatter licence_status remains To be confirmed; repository LICENSE is separate. Review rights before distributing."
+      }
+    },
+    {
+      "id": "ICL-S002",
+      "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      }
+    },
+    {
+      "id": "ICL-S003",
+      "path": "Shopping_Interaction_and_Evidence_Matrix.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence. Annex I perspectives are an inclusive design lens, not a determination of legal applicability."
+      }
+    },
+    {
+      "id": "ICL-S004",
+      "path": "Shopping_Journey_Examples.md",
+      "kind": "markdown",
+      "authority": "fictional design and research hypotheses; no observed participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      }
+    },
+    {
+      "id": "ICL-S005",
+      "path": "Shopping_Outcome_and_Experience_Evidence.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      }
+    },
+    {
+      "id": "ICL-S006",
+      "path": "Cross_Channel_and_Physical_Shopping.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      }
+    },
+    {
+      "id": "ICL-S007",
+      "path": "Shopping_Service_Handoff_Record.md",
+      "kind": "markdown",
+      "authority": "blank service handoff template; not a completed record or authority",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      }
+    },
+    {
+      "id": "ICL-S008",
+      "path": "Agentic_Shopping_and_Delegation.md",
+      "kind": "markdown",
+      "authority": "proposed lifecycle and shopping guidance; not adopted requirements or observed results",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The C00–C10 framework is the owning lifecycle source. Emotional perspectives are questions for research, not inferred feelings; use actual transaction and customer evidence."
+      }
+    }
+  ],
+  "dependencies": [],
+  "reviewed_exclusions": [
+    "AGENTS.md",
+    "README.md",
+    "huggingface/SETUP.md",
+    "huggingface/export-config.json"
+  ],
+  "selection": "Canonical C00–C10 framework and seven supporting shopping guides, including clearly labelled fictional examples and a blank service handoff record. Index original Markdown, not linked external sources.",
+  "candidate_roots": [
+    "*"
+  ],
+  "candidate_extensions": [
+    ".md",
+    ".json"
+  ],
+  "routes": [
+    {
+      "task": "Lifecycle journey C00–C10",
+      "start_with": [
+        {
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "source_id": "ICL-S001"
+        },
+        {
+          "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+          "source_id": "ICL-S002"
+        }
+      ],
+      "required_context": [
+        "customer goal and lifecycle stage",
+        "channel/host and supported preferences",
+        "actual state and evidence",
+        "accountable owner"
+      ],
+      "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval."
+    },
+    {
+      "task": "Information, comparisons and interaction",
+      "start_with": [
+        {
+          "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+          "source_id": "ICL-S002"
+        },
+        {
+          "path": "Shopping_Interaction_and_Evidence_Matrix.md",
+          "source_id": "ICL-S003"
+        },
+        {
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "source_id": "ICL-S001"
+        }
+      ],
+      "required_context": [
+        "customer goal and lifecycle stage",
+        "channel/host and supported preferences",
+        "actual state and evidence",
+        "accountable owner"
+      ],
+      "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval."
+    },
+    {
+      "task": "Email and account journeys",
+      "start_with": [
+        {
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "source_id": "ICL-S001"
+        },
+        {
+          "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+          "source_id": "ICL-S002"
+        }
+      ],
+      "required_context": [
+        "customer goal and lifecycle stage",
+        "channel/host and supported preferences",
+        "actual state and evidence",
+        "accountable owner"
+      ],
+      "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval."
+    },
+    {
+      "task": "Cross-channel physical shopping and recovery",
+      "start_with": [
+        {
+          "path": "Cross_Channel_and_Physical_Shopping.md",
+          "source_id": "ICL-S006"
+        },
+        {
+          "path": "Shopping_Service_Handoff_Record.md",
+          "source_id": "ICL-S007"
+        },
+        {
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "source_id": "ICL-S001"
+        }
+      ],
+      "required_context": [
+        "customer goal and lifecycle stage",
+        "channel/host and supported preferences",
+        "actual state and evidence",
+        "accountable owner"
+      ],
+      "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval."
+    },
+    {
+      "task": "Delegation, repeat purchase and transaction status",
+      "start_with": [
+        {
+          "path": "Agentic_Shopping_and_Delegation.md",
+          "source_id": "ICL-S008"
+        },
+        {
+          "path": "Shopping_Service_Handoff_Record.md",
+          "source_id": "ICL-S007"
+        },
+        {
+          "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+          "source_id": "ICL-S002"
+        }
+      ],
+      "required_context": [
+        "customer goal and lifecycle stage",
+        "channel/host and supported preferences",
+        "actual state and evidence",
+        "accountable owner"
+      ],
+      "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval."
+    },
+    {
+      "task": "Research and comparable outcomes",
+      "start_with": [
+        {
+          "path": "Shopping_Outcome_and_Experience_Evidence.md",
+          "source_id": "ICL-S005"
+        },
+        {
+          "path": "Shopping_Interaction_and_Evidence_Matrix.md",
+          "source_id": "ICL-S003"
+        },
+        {
+          "path": "Shopping_Journey_Examples.md",
+          "source_id": "ICL-S004"
+        },
+        {
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "source_id": "ICL-S001"
+        }
+      ],
+      "required_context": [
+        "customer goal and lifecycle stage",
+        "channel/host and supported preferences",
+        "actual state and evidence",
+        "accountable owner"
+      ],
+      "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval."
+    },
+    {
+      "task": "Service handoff and resolution",
+      "start_with": [
+        {
+          "path": "Shopping_Service_Handoff_Record.md",
+          "source_id": "ICL-S007"
+        },
+        {
+          "path": "Cross_Channel_and_Physical_Shopping.md",
+          "source_id": "ICL-S006"
+        },
+        {
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "source_id": "ICL-S001"
+        }
+      ],
+      "required_context": [
+        "customer goal and lifecycle stage",
+        "channel/host and supported preferences",
+        "actual state and evidence",
+        "accountable owner"
+      ],
+      "limitations": "Proposed guidance; no diagnosis, inferred feelings, conformance, financial authority or transaction confirmation from retrieval."
+    }
+  ]
+}
