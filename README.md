@@ -62,7 +62,7 @@ The following repositories provide complementary guidance and capabilities for m
 
 ### Governance, leadership and policy
 
-- Organisation_Governance_and_Strategy: https://github.com/Double-FW/Organisation_Governance_and_Strategy
+- Programme-level governance, responsibilities and evidence: [AI Accessibility Maturity Model programme map](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/blob/main/Programme_Operating_and_Reporting_Map.md) (draft practitioner pilot; not an adopted operating model).
 - Executive-and-Organisational-Commitments: https://github.com/Double-FW/Executive-and-Organisational-Commitments
 - Inclusion-and-Accessibility-Policy: https://github.com/Double-FW/Inclusion-and-Accessibility-Policy
 - Managing-Embedded-Accessibility-and-Inclusive-Design: https://github.com/Double-FW/Managing-Embedded-Accessibility-and-Inclusive-Design
